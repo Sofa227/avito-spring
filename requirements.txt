@@ -1,0 +1,4 @@
+requests>=2.31.0,<3
+pytest>=8.0.0,<9
+pytest-xdist>=3.5.0,<4
+allure-pytest>=2.13.0,<3
